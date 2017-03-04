@@ -1,1 +1,1 @@
-#One boys quest for a good yearbook picture
+#One boy's quest for a good yearbook picture
