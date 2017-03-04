@@ -1,1 +1,3 @@
 #One boy's quest for a good yearbook picture
+
+Picture Day follows to trials of a young schoolboy, dressed up in his best attire, only to realize he's nearly late for his school picture. With no other choice, our hero take a shortcut through the local paintball park. There he must evade any hazards that will dirty his clothes as well as fend of other paintballers looking to ruin his well groomed appearance. Will he make it there in one clean piece, or will he succumb to the dirt?
