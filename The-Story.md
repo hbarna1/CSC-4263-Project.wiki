@@ -1,0 +1,1 @@
+#One boys quest for a good yearbook picture
