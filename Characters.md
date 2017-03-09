@@ -3,7 +3,7 @@ List of characters included in the game.
 
 #Main Character
 (Insert Whitest name here):
-The playable character
+The playable character wielding one paintball gun.
 
 #Enemies
 Basic Shooter:
