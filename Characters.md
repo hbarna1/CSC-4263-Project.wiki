@@ -2,15 +2,15 @@
 List of characters included in the game.
 
 #Main Character
-(Insert Whitest name here):
-The playable character wielding one paintball gun.
+(Protagonist name TBD, something overly preppy and nerdy):
+The playable character wielding a stolen paintball gun.
 
 #Enemies
-Basic Shooter:
-The standard enemy wielding one paintball gun. Appears repeatedly throughout the game.
+Standard infantry:  
+The standard enemies wielding paintball guns. Multiple color variants of standard infantry exist, each with a simple shooting pattern: straight-line firing, diagonal-line firing, and player-targeted firing
 
-Beefcake Shooter:
-The super buff shooter 
+Musclehead gunner:  
+Bigger, badder, and uglier than traditional shooters. Takes more hits to take down.
 
-Double Shooter:
-A shooter wielding two paintball guns. Appears
+Dual-wielder:  
+A kid who has seen too many action movies. Shoots two guns at once, for an increased rate of fire.
