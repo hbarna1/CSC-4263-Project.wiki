@@ -10,7 +10,13 @@ Picture Day puts you in the role of a young boy who much make his way through a 
 * Unique obstacles, increasing in frequency over time and special items to overcome them.
 * Auto-scrolling will provide a sense of fast paced action and will require the player to be reactive.
 
-##Obstacles:
+##Obstacles
 * Barricades: Obstruct path and bullets.
 * Rocks: Large enough to obstruct movement, but short enough to be shot over.
 * Mud puddles: Clean hazards that are spread across the map. Step in one and splat mud on your clothes, losing health.
+
+##Power-ups
+* Parka: A thin, plastic hood. Prevents a couple of instances of damage from bullets.
+* Boots: A cheap pair of footwear. Helps cross a mud puddle or two without taking damage before breaking.
+* Balloon: A grenade-like weapon. Press an alternate fire key to use a balloon charge, and fire a balloon, which bursts for area of effect damage when it hits something.
+* Clean rag: A surprisingly clean rag that can be used from some light grooming, to restore a hit of damage.
