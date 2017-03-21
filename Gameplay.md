@@ -9,3 +9,8 @@ Picture Day puts you in the role of a young boy who much make his way through a 
 * Power-ups and unique single-use items will be rewarded for defeating powerful enemies.
 * Unique obstacles, increasing in frequency over time and special items to overcome them.
 * Auto-scrolling will provide a sense of fast paced action and will require the player to be reactive.
+
+##Obstacles:
+* Barricades: Obstruct path and bullets.
+* Rocks: Large enough to obstruct movement, but short enough to be shot over.
+* Mud puddles: Clean hazards that are spread across the map. Step in one and splat mud on your clothes, losing health.
