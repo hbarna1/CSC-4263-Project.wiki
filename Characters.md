@@ -9,6 +9,9 @@ The playable character wielding a stolen paintball gun.
 Standard infantry:  
 The standard enemies wielding paintball guns. Multiple color variants of standard infantry exist, each with a simple shooting pattern: straight-line firing, diagonal-line firing, and player-targeted firing.
 
+Coffee-fueled teens:
+Can't stop moving around. Run up and down while firing.
+
 Musclehead gunner:  
 Bigger, badder, and uglier than traditional shooters. Takes more hits to take down.
 
